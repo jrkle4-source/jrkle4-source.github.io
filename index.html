@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Personal Details</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <link rel="stylesheet" href="styles.css" />
+             <script src="script.js" defer></script>
+    </head>
+    
+    <body>
+        <header class="main-header"><h1 class="personal-details">Personal Details</h1></header>
+        <main>
+            <button id="toggle-btn">Show Personal Details</button>
+            <div id="personal-details" class="hidden">
+             <section><h2>About Me</h2>
+        <p>My name is Jasmine Klemencic and I am 20 years old. I love my cats, family and friends. I only recently got interested in the IT industry but I am excited to learn more.</p>
+        </section>
+        <section><h2>Fun Facts</h2>
+        <p>Some fun facts include that I am a twin, I'm a type one diabetic and I was born on a public holiday.</p>
+        </section>  
+        <section>
+            <h2>Study Goals</h2> 
+        <ul>    
+            <li>Complete the IT diploma</li>
+            <li>Complete bachelors of IT</li>
+            <li>Do workplacement while completing bachelors</li>
+            <li>Attend IT networking events</li>
+        </ul>
+        </section>    
+        
+        <p> I support the <a href="https://www.carltonfc.com.au/">Carlton Football Club</a></p>
+             <img src="data:image/png;base64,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" alt="carlton football club logo">
+        </div>
+        </main>
+    </body>
+</html>

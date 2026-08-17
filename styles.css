@@ -1,0 +1,50 @@
+body {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  background-color: #f8f9fa;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #333333;
+}
+
+h1,h2 {
+  color: #001b3a
+}
+
+ul {
+padding-left: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+a {
+color:#001b3a;
+text-decoration: none;
+font-weight: 500;
+transition: color 0.2s ease;
+}
+
+a:hover {
+text-decoration: underline;
+color:blue
+}
+
+
+figure {
+margin: 2rem 0 0 0;
+text-align: center;
+}
+
+img {
+max-width: 100%;
+height: auto;
+display: inline-block;
+}
+
+.hidden {
+  display: none;
+}
